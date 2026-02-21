@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do List</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ===================== MAIN CONTAINER ===================== -->
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <h1>My Tasks</h1>
+      <p>Stay organized, one task at a time.</p>
+    </div>
+
+    <!-- Input Row: text field + add button -->
+    <div class="input-row">
+      <input type="text" id="task-input" placeholder="Add a new task..." maxlength="100"/>
+      <button id="add-btn" title="Add Task">+</button>
+    </div>
+
+    <!-- Filter Tabs: All / Active / Done -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="done">Done</button>
+    </div>
+
+    <!-- Task List (populated by JavaScript) -->
+    <ul id="task-list"></ul>
+
+    <!-- Footer: task count + clear completed button -->
+    <div class="footer">
+      <span id="task-count">0 tasks left</span>
+      <button class="clear-btn" id="clear-done-btn">Clear completed</button>
+    </div>
+
+  </div>
+
+  <!-- Link to external JS file (at bottom so HTML loads before JS runs) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
